@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+
+# Dataset không đưa lên GitHub
+data/raw/
+data/clean/
+
+# Chỉ giữ model đã promote
+models/*.joblib
+!models/network_flow_model.joblib
+
+# Runtime output
+*.log
+ai-results.json

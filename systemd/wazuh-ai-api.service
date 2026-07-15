@@ -1,0 +1,19 @@
+[Unit]
+Description=Wazuh AI analysis API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=wazuh
+Group=wazuh
+WorkingDirectory=/opt/wazuh-ai-framework
+EnvironmentFile=-/etc/wazuh-ai.env
+ExecStart=/opt/wazuh-ai-framework/.venv/bin/uvicorn ai_service.main:app --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

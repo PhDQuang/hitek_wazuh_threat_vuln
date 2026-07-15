@@ -1,0 +1,119 @@
+{
+  "model": "histgb",
+  "model_version": "20260714T125148Z",
+  "task": "binary",
+  "feature_profile": "suricata",
+  "split": "day",
+  "fit_seconds": 4.871559152001282,
+  "feature_count": 12,
+  "decision_threshold": 0.0014017999143224324,
+  "sample_class_distribution": {
+    "benign": 50000,
+    "attack": 50000
+  },
+  "split_rows": {
+    "train": 54669,
+    "validation": 10148,
+    "test": 35183
+  },
+  "validation": {
+    "rows": 10148,
+    "accuracy": 0.9559519117067402,
+    "balanced_accuracy": 0.9381409026498349,
+    "macro_f1": 0.9212032188211938,
+    "weighted_f1": 0.9567820852569069,
+    "latency_ms_per_1000_rows": 5.675498423489664,
+    "decision_threshold": 0.0014017999143224324,
+    "classification_report": {
+      "attack": {
+        "precision": 0.8296918767507003,
+        "recall": 0.9119458128078818,
+        "f1-score": 0.8688765033734233,
+        "support": 1624.0
+      },
+      "benign": {
+        "precision": 0.9829008728925027,
+        "recall": 0.9643359924917879,
+        "f1-score": 0.9735299342689643,
+        "support": 8524.0
+      },
+      "accuracy": 0.9559519117067402,
+      "macro avg": {
+        "precision": 0.9062963748216015,
+        "recall": 0.9381409026498349,
+        "f1-score": 0.9212032188211938,
+        "support": 10148.0
+      },
+      "weighted avg": {
+        "precision": 0.9583826023234953,
+        "recall": 0.9559519117067402,
+        "f1-score": 0.9567820852569069,
+        "support": 10148.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1481,
+        143
+      ],
+      [
+        304,
+        8220
+      ]
+    ],
+    "positive_class": "attack",
+    "roc_auc": 0.9674591648501014,
+    "pr_auc": 0.7724732769548079
+  },
+  "test": {
+    "rows": 35183,
+    "accuracy": 0.6438336696700111,
+    "balanced_accuracy": 0.7037874651615712,
+    "macro_f1": 0.6394624360682567,
+    "weighted_f1": 0.6305721548219422,
+    "latency_ms_per_1000_rows": 4.736380638337122,
+    "decision_threshold": 0.0014017999143224324,
+    "classification_report": {
+      "attack": {
+        "precision": 0.9602168132542442,
+        "recall": 0.4360689238772003,
+        "f1-score": 0.5997636462359066,
+        "support": 21531.0
+      },
+      "benign": {
+        "precision": 0.5220625861050974,
+        "recall": 0.971506006445942,
+        "f1-score": 0.6791612259006068,
+        "support": 13652.0
+      },
+      "accuracy": 0.6438336696700111,
+      "macro avg": {
+        "precision": 0.7411396996796709,
+        "recall": 0.7037874651615712,
+        "f1-score": 0.6394624360682567,
+        "support": 35183.0
+      },
+      "weighted avg": {
+        "precision": 0.7902005693569032,
+        "recall": 0.6438336696700111,
+        "f1-score": 0.6305721548219422,
+        "support": 35183.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        9389,
+        12142
+      ],
+      [
+        389,
+        13263
+      ]
+    ],
+    "positive_class": "attack",
+    "roc_auc": 0.6631435132001837,
+    "pr_auc": 0.8089470659156188
+  },
+  "artifact": "models/cicids_clean_suricata_binary_histgb_20260714T125148Z.joblib",
+  "promoted_artifact": null
+}

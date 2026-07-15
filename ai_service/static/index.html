@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Wazuh AI laboratory console" />
+    <title>Wazuh AI · Lab Console</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Wazuh AI home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36"><path d="M18 3 31 8v9c0 8.2-5.1 13.4-13 16-7.9-2.6-13-7.8-13-16V8l13-5Z"/><path d="m11 18 4 4 10-10"/></svg>
+        </span>
+        <span><strong>Wazuh AI</strong><small>LAB CONSOLE</small></span>
+      </a>
+      <nav>
+        <a href="/alerts">Live Alerts</a>
+        <a href="/api/docs">API Docs</a>
+        <a href="/api/redoc">ReDoc</a>
+        <a class="github-like" href="/api/v1/openapi.json">OpenAPI</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow"><span class="pulse"></span> AI ENRICHMENT PIPELINE</p>
+          <h1>Phân tích sự kiện bảo mật<br /><span>rõ ràng, có thể kiểm chứng.</span></h1>
+          <p class="hero-copy">Console thử nghiệm cho Wazuh alerts và Suricata network flows. Gửi JSON, xem classification, confidence và model metadata ngay tại một nơi.</p>
+        </div>
+        <div class="hero-status" id="hero-status">
+          <span class="status-dot"></span>
+          <div><small>SERVICE STATUS</small><strong id="service-status">Đang kết nối…</strong></div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Service information">
+        <article class="metric-card">
+          <span class="metric-icon cyan">01</span>
+          <div><small>ALERT MODEL</small><strong id="alert-model">—</strong><p id="alert-version">Chưa tải</p></div>
+        </article>
+        <article class="metric-card">
+          <span class="metric-icon violet">02</span>
+          <div><small>NETWORK MODEL</small><strong id="network-model">—</strong><p id="network-version">Chưa cấu hình</p></div>
+        </article>
+        <article class="metric-card">
+          <span class="metric-icon green">03</span>
+          <div><small>FEATURE PROFILE</small><strong id="feature-profile">—</strong><p>Inference schema</p></div>
+        </article>
+        <article class="metric-card">
+          <span class="metric-icon amber">04</span>
+          <div><small>API VERSION</small><strong id="api-version">—</strong><p>Stable contract</p></div>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <div class="workspace-heading">
+          <div><p class="eyebrow">ANALYSIS WORKSPACE</p><h2>Test inference</h2></div>
+          <button class="ghost-button" id="reset-button" type="button">Khôi phục mẫu</button>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Analysis input type">
+          <button class="tab active" role="tab" aria-selected="true" data-mode="alert">
+            <span>W</span> Wazuh Alert
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-mode="suricata">
+            <span>S</span> Suricata Flow
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-mode="network">
+            <span>N</span> Network Features
+          </button>
+        </div>
+
+        <div class="panels">
+          <article class="panel input-panel">
+            <header><div><span class="panel-kicker">REQUEST</span><h3 id="request-title">Normalized Wazuh alert</h3></div><span class="format">JSON</span></header>
+            <div class="editor-wrap">
+              <div class="line-rail" aria-hidden="true">1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14</div>
+              <textarea id="json-input" spellcheck="false" aria-label="JSON request body"></textarea>
+            </div>
+            <footer>
+              <span id="endpoint-label">POST /api/v1/analyze/alert</span>
+              <button class="primary-button" id="analyze-button" type="button">
+                <span>Phân tích</span><svg viewBox="0 0 20 20"><path d="m7 4 6 6-6 6"/></svg>
+              </button>
+            </footer>
+          </article>
+
+          <article class="panel output-panel">
+            <header><div><span class="panel-kicker">RESPONSE</span><h3>Kết quả phân tích</h3></div><button class="copy-button" id="copy-button" type="button">Copy</button></header>
+            <div class="result-empty" id="result-empty">
+              <div class="radar"><span></span><span></span><i></i></div>
+              <strong>Sẵn sàng phân tích</strong>
+              <p>Kết quả classification và risk signals sẽ xuất hiện tại đây.</p>
+            </div>
+            <pre id="json-output" hidden></pre>
+            <footer class="response-meta">
+              <span id="response-status">Chưa có request</span>
+              <span id="response-time">— ms</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>WAZUH AI FRAMEWORK</span>
+      <span>Prototype · Shadow mode recommended</span>
+    </footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+{
+  "data_dir": "data/raw/MachineLearningCVE",
+  "total_rows": 2830743,
+  "labels": {
+    "DDoS": 128027,
+    "BENIGN": 2273097,
+    "PortScan": 158930,
+    "Bot": 1966,
+    "Infiltration": 36,
+    "Web Attack - Brute Force": 1507,
+    "Web Attack - XSS": 652,
+    "Web Attack - Sql Injection": 21,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS Hulk": 231073,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "DoS GoldenEye": 10293,
+    "Heartbleed": 11
+  },
+  "files": [
+    {
+      "file": "data/raw/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "rows": 225745,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 4,
+      "infinite_numeric_values": 64,
+      "labels": {
+        "DDoS": 128027,
+        "BENIGN": 97718
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "rows": 286467,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 15,
+      "infinite_numeric_values": 727,
+      "labels": {
+        "BENIGN": 127537,
+        "PortScan": 158930
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "rows": 191033,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 28,
+      "infinite_numeric_values": 216,
+      "labels": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv",
+      "rows": 529918,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 64,
+      "infinite_numeric_values": 810,
+      "labels": {
+        "BENIGN": 529918
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "rows": 288602,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 18,
+      "infinite_numeric_values": 396,
+      "labels": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "rows": 170366,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 20,
+      "infinite_numeric_values": 250,
+      "labels": {
+        "BENIGN": 168186,
+        "Web Attack - Brute Force": 1507,
+        "Web Attack - XSS": 652,
+        "Web Attack - Sql Injection": 21
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv",
+      "rows": 445909,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 201,
+      "infinite_numeric_values": 327,
+      "labels": {
+        "BENIGN": 432074,
+        "FTP-Patator": 7938,
+        "SSH-Patator": 5897
+      }
+    },
+    {
+      "file": "data/raw/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv",
+      "rows": 692703,
+      "columns": 79,
+      "duplicate_column_names": 0,
+      "missing_numeric_values": 1008,
+      "infinite_numeric_values": 1586,
+      "labels": {
+        "BENIGN": 440031,
+        "DoS Hulk": 231073,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      }
+    }
+  ]
+}

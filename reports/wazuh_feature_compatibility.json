@@ -1,0 +1,86 @@
+{
+  "clean_dataset_manifest": "data/clean/cicids2017/manifest.json",
+  "ordinary_wazuh_alert": {
+    "compatible": false,
+    "available_model_features": [],
+    "missing_feature_count": 69,
+    "reason": "The normalized Wazuh alert schema contains rule/agent/log fields, not CICFlowMeter packet and flow statistics",
+    "recommendation": "Train a separate alert-native model from labeled Wazuh alert JSON"
+  },
+  "cicids_full_profile": {
+    "compatible": false,
+    "feature_count": 69,
+    "reason": "Most IAT, TCP flag, active/idle and window features are absent from Wazuh alerts"
+  },
+  "suricata_eve_flow_via_wazuh": {
+    "compatible": true,
+    "conditional": true,
+    "feature_count": 12,
+    "features": [
+      "Destination Port",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Flow Bytes/s",
+      "Flow Packets/s",
+      "Down/Up Ratio",
+      "Average Packet Size",
+      "Avg Fwd Segment Size",
+      "Avg Bwd Segment Size"
+    ],
+    "mapping": {
+      "Destination Port": [
+        "dest_port",
+        "flow.dest_port"
+      ],
+      "Flow Duration": [
+        "flow.age",
+        "flow.start",
+        "flow.end",
+        "timestamp"
+      ],
+      "Total Fwd Packets": [
+        "flow.pkts_toserver"
+      ],
+      "Total Backward Packets": [
+        "flow.pkts_toclient"
+      ],
+      "Total Length of Fwd Packets": [
+        "flow.bytes_toserver"
+      ],
+      "Total Length of Bwd Packets": [
+        "flow.bytes_toclient"
+      ],
+      "Flow Bytes/s": [
+        "derived:directional_bytes/duration"
+      ],
+      "Flow Packets/s": [
+        "derived:directional_packets/duration"
+      ],
+      "Down/Up Ratio": [
+        "derived:pkts_toclient/pkts_toserver"
+      ],
+      "Average Packet Size": [
+        "derived:total_bytes/total_packets"
+      ],
+      "Avg Fwd Segment Size": [
+        "derived:bytes_toserver/pkts_toserver"
+      ],
+      "Avg Bwd Segment Size": [
+        "derived:bytes_toclient/pkts_toclient"
+      ]
+    },
+    "requirements": [
+      "Suricata EVE flow output is enabled",
+      "Wazuh agent collects eve.json or the live adapter reads it directly",
+      "External validation is performed because byte semantics differ from CICFlowMeter"
+    ]
+  },
+  "decision": {
+    "training_profile": "suricata",
+    "offline_only_profile": "full",
+    "api_endpoint": "/analyze/suricata-flow"
+  }
+}

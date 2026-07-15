@@ -1,0 +1,73 @@
+{
+  "status": "clean",
+  "data_dir": "data/clean/cicids2017",
+  "files": 8,
+  "rows": 2522362,
+  "columns_in_raw_schema": 70,
+  "labels": {
+    "DDoS": 128016,
+    "BENIGN": 2096484,
+    "PortScan": 90819,
+    "Bot": 1953,
+    "Infiltration": 36,
+    "Web Attack - Brute Force": 1470,
+    "Web Attack - XSS": 652,
+    "Web Attack - Sql Injection": 21,
+    "FTP-Patator": 5933,
+    "SSH-Patator": 3219,
+    "DoS Hulk": 172849,
+    "DoS slowloris": 5385,
+    "DoS Slowhttptest": 5228,
+    "DoS GoldenEye": 10286,
+    "Heartbleed": 11
+  },
+  "error_count": 0,
+  "warning_count": 0,
+  "issues": [],
+  "missing_by_column": {},
+  "infinite_by_column": {},
+  "non_numeric_by_column": {},
+  "constant_columns": [],
+  "file_reports": [
+    {
+      "file": "data/clean/cicids2017/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.clean.csv.gz",
+      "rows": 223112,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.clean.csv.gz",
+      "rows": 212589,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Friday-WorkingHours-Morning.pcap_ISCX.clean.csv.gz",
+      "rows": 180193,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Monday-WorkingHours.pcap_ISCX.clean.csv.gz",
+      "rows": 502787,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.clean.csv.gz",
+      "rows": 246030,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.clean.csv.gz",
+      "rows": 156689,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Tuesday-WorkingHours.pcap_ISCX.clean.csv.gz",
+      "rows": 410197,
+      "duplicate_rows": 0
+    },
+    {
+      "file": "data/clean/cicids2017/Wednesday-workingHours.pcap_ISCX.clean.csv.gz",
+      "rows": 590765,
+      "duplicate_rows": 0
+    }
+  ]
+}

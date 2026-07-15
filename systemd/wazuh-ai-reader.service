@@ -1,0 +1,19 @@
+[Unit]
+Description=Wazuh AI alert reader
+After=network-online.target wazuh-manager.service wazuh-ai-api.service
+Wants=network-online.target wazuh-ai-api.service
+
+[Service]
+Type=simple
+User=wazuh
+Group=wazuh
+WorkingDirectory=/opt/wazuh-ai-framework
+EnvironmentFile=-/etc/wazuh-ai.env
+ExecStart=/opt/wazuh-ai-framework/.venv/bin/python -m alert_reader.reader
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
