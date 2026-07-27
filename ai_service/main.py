@@ -9,6 +9,8 @@ from typing import Any, Literal
 from fastapi import APIRouter, FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, StreamingResponse
 
+from dotenv import load_dotenv
+
 from ai_service.history import event_statistics, recent_events, stream_events
 from ai_service.network_predictor import NetworkFlowPredictor
 from ai_service.predictor import Predictor, build_predictor
@@ -21,6 +23,7 @@ from ai_service.schemas import (
 )
 from ai_service.suricata_features import build_suricata_features
 
+load_dotenv()
 logger = logging.getLogger("wazuh-ai-api")
 predictor: Predictor = build_predictor()
 network_predictor: NetworkFlowPredictor | None = None

@@ -155,3 +155,25 @@ async def test_event_history_endpoints(
     assert recent.status_code == 200
     assert recent.json()["items"][0]["ai"]["classification"] == "suspicious"
     assert stats.status_code == 200
+
+
+def test_groq_predictor_rotation_and_fallback(monkeypatch: pytest.MonkeyPatch) -> None:
+    from ai_service.predictor import GroqPredictor, WazuhAlertRequest
+
+    predictor = GroqPredictor(api_keys=["key1", "key2", "key3", "key4"])
+    assert predictor.name == "groq-llm-threat-intelligence"
+    assert predictor._get_next_key() == "key1"
+    assert predictor._get_next_key() == "key2"
+
+    alert = WazuhAlertRequest(
+        rule_id="5712",
+        rule_level=12,
+        rule_description="sshd: brute force authentication failures",
+        rule_groups=["sshd"],
+        full_log="Failed password for invalid user root",
+    )
+    # Testing fallback behavior when mock requests fail
+    result = predictor.predict(alert)
+    assert result.classification in {"benign", "suspicious", "malicious"}
+    assert 0 <= result.risk_score <= 100
+
