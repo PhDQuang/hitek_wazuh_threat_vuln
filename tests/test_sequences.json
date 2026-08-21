@@ -1,0 +1,2026 @@
+{
+    "benign": [
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1001"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1001"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1001"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "10142"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1001"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "8200"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "6000"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1530"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "ossec"
+                },
+                "full_log": "ossec: Agent started: 'agent1->any'.",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": " "
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1014"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "8198"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "6003"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "8200"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1014"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "8198"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "326"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1000"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1014"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "1001"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-20T10:00:00.000+0000",
+            "agent_id": "001",
+            "agent_name": "9dde6f34-f905-4079-8652-0c9f61043ebc",
+            "rule_level": 3,
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "imagePath": " "
+                        },
+                        "system": {
+                            "eventID": "8224"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "malicious": [
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319\\\\mscorsvw.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319\\\\mscorsvw.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Program Files (x86)\\\\Microsoft\\\\EdgeUpdate\\\\MicrosoftEdgeUpdate.exe",
+                            "parentCommandLine": " ",
+                            "hashes": "SHA1=C94CEC3A6F102EF38EB1D913D61A03B2100983FE,MD5=FF11E73B7D8A3A0822E95DD68DA10B13,SHA256=0F15534DC00A65E980CAA2E11F5D5251518D528F2F28165E9881B598BF64BDD1,IMPHASH=59BF7D0FAD0B5B7F706EA9250167BD5B",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": "C:\\\\Windows\\\\SysWOW64\\\\taskschd.dll",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "7"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": "SYSTEM",
+                            "subjectUserSid": "S-1-5-18",
+                            "targetUserSid": "S-1-5-18",
+                            "subjectUserName": "DESKTOP-DS4FBF4$",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "4624"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": "SYSTEM",
+                            "subjectUserSid": "S-1-5-18",
+                            "targetUserSid": "S-1-5-18",
+                            "subjectUserName": "DESKTOP-DS4FBF4$",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "4624"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\WINDOWS\\\\system32\\\\svchost.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\WINDOWS\\\\system32\\\\svchost.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\mousocoreworker.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\mousocoreworker.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\mousocoreworker.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\svchost.exe",
+                            "parentCommandLine": " ",
+                            "hashes": "SHA1=633C92F5A5000CDE3235C7FDC306B2B04C501C48,MD5=84F942C1A4BD60C94EBEC6643E0216C9,SHA256=BBE733452E6CE871D5D2064948847AAB2A71F7FEDA2C962BA4002F64E2D198F2,IMPHASH=B7A4477FA36E2E5287EE76AC4AFCB05B",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": "C:\\\\Windows\\\\System32\\\\taskschd.dll",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "7"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\mousocoreworker.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\mousocoreworker.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": "SYSTEM",
+                            "subjectUserSid": "S-1-5-18",
+                            "targetUserSid": "S-1-5-18",
+                            "subjectUserName": "DESKTOP-DS4FBF4$",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "4624"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "8224"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319\\\\mscorsvw.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\Microsoft.NET\\\\Framework64\\\\v4.0.30319\\\\mscorsvw.exe",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "11"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": " ",
+                            "parentCommandLine": " ",
+                            "hashes": " ",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": " ",
+                            "parentUser": " ",
+                            "imageLoaded": " ",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "16384"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\sppsvc.exe",
+                            "parentCommandLine": " ",
+                            "hashes": "SHA1=633C92F5A5000CDE3235C7FDC306B2B04C501C48,MD5=84F942C1A4BD60C94EBEC6643E0216C9,SHA256=BBE733452E6CE871D5D2064948847AAB2A71F7FEDA2C962BA4002F64E2D198F2,IMPHASH=B7A4477FA36E2E5287EE76AC4AFCB05B",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\NETWORK SERVICE",
+                            "parentUser": " ",
+                            "imageLoaded": "C:\\\\Windows\\\\System32\\\\taskschd.dll",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "7"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        },
+        {
+            "timestamp": "2026-08-16T12:00:00Z",
+            "rule_level": 5,
+            "rule_description": "Reconstructed Test Log",
+            "rule_id": "9999",
+            "rule_groups": [
+                "syslog"
+            ],
+            "agent_name": "TestAgent_001",
+            "agent_id": "001",
+            "raw_alert": {
+                "decoder": {
+                    "name": "windows_eventchannel"
+                },
+                "full_log": " ",
+                "data": {
+                    "win": {
+                        "eventdata": {
+                            "targetUserName": " ",
+                            "subjectUserSid": " ",
+                            "targetUserSid": " ",
+                            "subjectUserName": " ",
+                            "image": "C:\\\\Windows\\\\System32\\\\svchost.exe",
+                            "parentCommandLine": " ",
+                            "hashes": "SHA1=633C92F5A5000CDE3235C7FDC306B2B04C501C48,MD5=84F942C1A4BD60C94EBEC6643E0216C9,SHA256=BBE733452E6CE871D5D2064948847AAB2A71F7FEDA2C962BA4002F64E2D198F2,IMPHASH=B7A4477FA36E2E5287EE76AC4AFCB05B",
+                            "parentImage": " ",
+                            "commandLine": " ",
+                            "integrityLevel": " ",
+                            "user": "NT AUTHORITY\\\\SYSTEM",
+                            "parentUser": " ",
+                            "imageLoaded": "C:\\\\Windows\\\\System32\\\\taskschd.dll",
+                            "sourceUser": " ",
+                            "targetImage": " ",
+                            "sourceImage": " ",
+                            "targetUser": " ",
+                            "destinationPort": " ",
+                            "userParameters": " ",
+                            "userWorkstations": " ",
+                            "userAccountControl": " ",
+                            "destinationPortName": " ",
+                            "imagePath": " ",
+                            "newTargetUserName": " ",
+                            "oldTargetUserName": " "
+                        },
+                        "system": {
+                            "eventID": "7"
+                        },
+                        "logFileCleared": {
+                            "subjectUserName": " ",
+                            "subjectUserSid": " "
+                        }
+                    },
+                    "dstuser": " ",
+                    "srcuser": " "
+                }
+            }
+        }
+    ]
+}

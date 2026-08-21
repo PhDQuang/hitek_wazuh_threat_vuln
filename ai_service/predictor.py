@@ -170,124 +170,13 @@ class JoblibPredictor:
         )
 
 
-class GroqPredictor:
-    """Predictor using Groq Cloud API with multi-key rotation and JSON Schema output."""
-
-    name = "groq-llm-threat-intelligence"
-
-    def __init__(self, api_keys: list[str], model: str = "llama-3.3-70b-versatile", version: str = "1.0.0") -> None:
-        self.api_keys = [k.strip() for k in api_keys if k.strip()]
-        if not self.api_keys:
-            raise RuntimeError("At least one Groq API key must be provided")
-        self.model = model
-        self.version = version
-        self._key_index = 0
-        self._mock_fallback = MockPredictor()
-
-    def _get_next_key(self) -> str:
-        key = self.api_keys[self._key_index % len(self.api_keys)]
-        self._key_index += 1
-        return key
-
-    def predict(self, alert: WazuhAlertRequest) -> PredictionResult:
-        import json
-        import requests
-
-        system_prompt = (
-            "You are a Senior SOC Analyst and Threat Intelligence Expert. "
-            "Analyze the given security log/alert and determine if it represents malicious, suspicious, or benign activity. "
-            "Respond ONLY with a valid JSON object matching this schema:\n"
-            "{\n"
-            '  "classification": "benign" | "suspicious" | "malicious",\n'
-            '  "risk_score": <int 0 to 100>,\n'
-            '  "confidence": <float 0.0 to 1.0>,\n'
-            '  "attack_type": "<short attack identifier, e.g. ssh_brute_force, powershell_obfuscation, privileged_command>",\n'
-            '  "explanation": ["<short key point 1>", "<short key point 2>"],\n'
-            '  "recommended_action": "<action recommendation>"\n'
-            "}"
-        )
-
-        user_content = (
-            f"Rule Level: {alert.rule_level}\n"
-            f"Rule Description: {alert.rule_description or 'N/A'}\n"
-            f"Rule Groups: {', '.join(alert.rule_groups)}\n"
-            f"Agent Name: {alert.agent_name or 'N/A'} (IP: {alert.agent_ip or 'N/A'})\n"
-            f"Source IP: {alert.source_ip or 'N/A'}, Source User: {alert.source_user or 'N/A'}\n"
-            f"Full Log: {alert.full_log or 'N/A'}"
-        )
-
-        for _ in range(len(self.api_keys)):
-            current_key = self._get_next_key()
-            headers = {
-                "Authorization": f"Bearer {current_key}",
-                "Content-Type": "application/json",
-            }
-            payload = {
-                "model": self.model,
-                "response_format": {"type": "json_object"},
-                "messages": [
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": user_content},
-                ],
-                "temperature": 0.2,
-            }
-
-            try:
-                resp = requests.post(
-                    "https://api.groq.com/openai/v1/chat/completions",
-                    headers=headers,
-                    json=payload,
-                    timeout=10,
-                )
-                if resp.status_code == 429:
-                    continue
-
-                if resp.status_code == 200:
-                    data = resp.json()
-                    content = data["choices"][0]["message"]["content"]
-                    parsed = json.loads(content)
-
-                    raw_class = str(parsed.get("classification", "suspicious")).lower()
-                    if raw_class not in {"benign", "suspicious", "malicious"}:
-                        raw_class = "suspicious"
-                    classification = cast(Classification, raw_class)
-
-                    risk_score = int(parsed.get("risk_score", 50))
-                    risk_score = max(0, min(100, risk_score))
-
-                    confidence = float(parsed.get("confidence", 0.8))
-                    confidence = max(0.0, min(1.0, confidence))
-
-                    attack_type = str(parsed.get("attack_type", "unknown"))
-                    raw_expl = parsed.get("explanation", [])
-                    if isinstance(raw_expl, str):
-                        explanation = [raw_expl]
-                    elif isinstance(raw_expl, list):
-                        explanation = [str(x) for x in raw_expl]
-                    else:
-                        explanation = ["LLM threat analysis completed."]
-
-                    recommended_action = str(parsed.get("recommended_action", _action_for_classification(classification)))
-
-                    return PredictionResult(
-                        classification=classification,
-                        risk_score=risk_score,
-                        confidence=confidence,
-                        attack_type=attack_type,
-                        explanation=explanation,
-                        recommended_action=recommended_action,
-                    )
-            except Exception:
-                continue
-
-        return self._mock_fallback.predict(alert)
-
 
 def build_predictor() -> Predictor:
-    groq_keys_str = os.getenv("GROQ_API_KEYS") or os.getenv("GROQ_API_KEY") or ""
-    keys = [k.strip() for k in groq_keys_str.split(",") if k.strip()]
+    # Mặc định sử dụng pytorch model nếu không chỉ định
+    backend = os.getenv("PREDICTOR_BACKEND", "pytorch").lower()
     
-    backend = os.getenv("PREDICTOR_BACKEND", "").lower()
+    if backend and backend not in ("pytorch", "joblib", "mock"):
+        raise RuntimeError(f"Invalid PREDICTOR_BACKEND '{backend}'. Must be 'pytorch', 'joblib', or 'mock'.")
 
     if backend == "joblib":
         model_path = os.getenv("MODEL_PATH")
@@ -295,10 +184,29 @@ def build_predictor() -> Predictor:
             raise RuntimeError("MODEL_PATH must be set when PREDICTOR_BACKEND=joblib")
         return JoblibPredictor(Path(model_path), os.getenv("MODEL_VERSION", "1.0.0"))
 
-    if keys:
-        model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
-        return GroqPredictor(api_keys=keys, model=model)
+    if backend == "mock":
+        return MockPredictor()
 
+    if backend == "pytorch":
+        from ai_service.pytorch_predictor import PyTorchSequencePredictor
+        base_dir = Path(__file__).parent.parent
+        models_dir = base_dir / "models"
+        
+        vocab_path = Path(os.getenv("VOCAB_PATH", str(models_dir / "vocab.json")))
+        mitre_map_path = models_dir / "tier2_mitre_mapping.json"
+        thresh_path = models_dir / "tier1_thresholds.json"
+        reliable_path = models_dir / "tier2_reliable_classes.json"
+        confidence_path = models_dir / "tier2_confidence_gate.json"
+        
+        return PyTorchSequencePredictor(
+            models_dir=models_dir, 
+            vocab_path=vocab_path, 
+            mitre_map_path=mitre_map_path, 
+            thresh_path=thresh_path,
+            reliable_path=reliable_path,
+            confidence_path=confidence_path,
+            version=os.getenv("MODEL_VERSION", "2.0.0")
+        )
+        
     return MockPredictor()
-
 
