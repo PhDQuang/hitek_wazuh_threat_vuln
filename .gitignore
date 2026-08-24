@@ -1,25 +1,82 @@
-.env
-.venv/
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env.*
+!.env.example
+
+# Cache and testing
 .pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
+.nox/
+
+# Database
 *.db
 *.db-shm
 *.db-wal
+*.sqlite3
 
-# Dataset không đưa lên GitHub
-data/raw/
-data/clean/
-data/interim/
-data/processed/
-artifacts/wazuh_samples/private/
+# Jupyter
+.ipynb_checkpoints/
 
-# Chỉ giữ model đã promote
+# IDEs and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+*:Zone.Identifier
+
+# Project specific data
+data/
+!data/.gitkeep
+
+# Models (only keep promoted models)
 models/*.joblib
 !models/network_flow_model.joblib
 models/vulnerability/
 models/vulnerability-synthetic/
 
-# Runtime output
+# Artifacts, outputs and personal reports
+artifacts/wazuh_samples/private/
+results/
+reports/
+runtime/
+kaggle_upload/
+docs/*.docx
+docs/*.xlsx
+docs/*.pdf
+
+# Logs
 *.log
 ai-results.json

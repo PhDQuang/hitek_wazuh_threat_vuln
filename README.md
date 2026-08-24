@@ -52,6 +52,26 @@ alerts.json -> reader -> SQLite spool -> POST /api/v1/analyze/alert
                                       -> ai-results.json -> Wazuh localfile/rules
 ```
 
+Nhánh Vulnerability Collector/Enrichment chạy độc lập với model:
+
+```text
+wazuh-states-vulnerabilities-* -> PIT/search_after collector -> SQLite reconcile
+NVD + CISA KEV + FIRST EPSS + assets.csv                  -> enriched-vulnerabilities.jsonl
+```
+
+Hướng dẫn cấu hình, chạy dry-run và contract output nằm tại
+[`docs/VULNERABILITY_COLLECTOR_ENRICHMENT.md`](docs/VULNERABILITY_COLLECTOR_ENRICHMENT.md).
+
+Khi chưa có đủ endpoint để thu dữ liệu, generator v2 có thể tạo 40.000 scenario
+đa nền tảng với OS lifecycle, patch latency, exposure và security controls. Xem
+[`docs/HUONG_DAN_DATASET_AO_THUC_TE_V2.md`](docs/HUONG_DAN_DATASET_AO_THUC_TE_V2.md).
+Dataset này chỉ dùng cho nghiên cứu/pipeline test và artifact synthetic luôn bị
+chặn promotion lên production.
+
+Để benchmark Logistic/RF/GBDT/CatBoost/LightGBM/XGBoost, ordinal, TabM-style,
+FT-Transformer và anomaly models trên Kaggle với cùng split, xem
+[`docs/HUONG_DAN_KAGGLE_BENCHMARK.md`](docs/HUONG_DAN_KAGGLE_BENCHMARK.md).
+
 Reader bắt đầu ở cuối `alerts.json`, vì vậy không nạp lại lịch sử khi khởi động. Mỗi alert hợp lệ được ghi vào SQLite trước khi gửi. Khi API lỗi, reader retry với exponential backoff; khi file bị rotate hoặc truncate, reader tự mở lại. Hash của `timestamp + agent_id + rule_id + full_log` được dùng để loại alert trùng. Bản ghi dedup đã hoàn thành được giữ 7 ngày theo mặc định (`DEDUP_RETENTION_DAYS`) để database không tăng vô hạn.
 
 ## Cài đặt trên Ubuntu/WSL

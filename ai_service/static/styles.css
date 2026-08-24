@@ -166,3 +166,90 @@ select:focus, input:focus { border-color: rgba(40,215,208,.4); box-shadow: 0 0 0
 @media (max-width: 680px) { .topbar { height: auto; padding: 16px 20px; }.topbar nav a:not(.github-like) { display: none; } main { width: min(100% - 28px, 1240px); }.hero { padding: 52px 0 36px; flex-direction: column; }.hero-status { width: 100%; }.metrics { grid-template-columns: 1fr; }.tabs { width: 100%; overflow-x: auto; }.tab { white-space: nowrap; }.workspace-heading { align-items: center; }.page-footer { width: calc(100% - 28px); flex-direction: column; gap: 8px; }.panels { gap: 10px; } }
 @media (max-width: 1100px) { .event-filters { grid-template-columns: repeat(3, 1fr); }.alerts-metrics { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 720px) { .alerts-hero { padding: 42px 0 25px; align-items: stretch; flex-direction: column; }.stream-status { width: 100%; }.source-switch { grid-template-columns: 1fr; }.alerts-metrics { grid-template-columns: 1fr 1fr; }.event-filters { grid-template-columns: 1fr 1fr; }.event-browser-heading { align-items: flex-start; flex-direction: column; }.file-state { max-width: 100%; }.timeline-card > header { height: auto; padding: 15px; gap: 10px; }.alert-stat { min-height: 105px; }.event-filters .filter-button, .event-filters .ghost-button { width: 100%; justify-content: center; } }
+
+/* ═══════════════════════════════════════════════════════════════
+   Vulnerability Dashboard
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  --p1: #ff4060;
+  --p1-soft: rgba(255,64,96,.12);
+  --p2: #ff8c42;
+  --p2-soft: rgba(255,140,66,.12);
+  --p3: #f4b95f;
+  --p3-soft: rgba(244,185,95,.12);
+  --p4: #43d989;
+  --p4-soft: rgba(67,217,137,.1);
+}
+
+/* Pulse accent for vulnerability header */
+.vuln-pulse { background: var(--p1); box-shadow: 0 0 0 5px var(--p1-soft), 0 0 18px var(--p1); }
+
+/* Priority stat cards */
+.vuln-metrics { grid-template-columns: repeat(5, 1fr); }
+.alert-stat.vuln-p1 { color: var(--p1); }
+.alert-stat.vuln-p1::after { background: var(--p1); }
+.alert-stat.vuln-p2 { color: var(--p2); }
+.alert-stat.vuln-p2::after { background: var(--p2); }
+.alert-stat.vuln-p3 { color: var(--p3); }
+.alert-stat.vuln-p3::after { background: var(--p3); }
+.alert-stat.vuln-p4 { color: var(--p4); }
+.alert-stat.vuln-p4::after { background: var(--p4); }
+
+/* Priority badges */
+.classification-badge.prio-P1 { color: var(--p1); border-color: rgba(255,64,96,.3); background: var(--p1-soft); animation: prio-glow-p1 2.5s ease-in-out infinite; }
+.classification-badge.prio-P2 { color: var(--p2); border-color: rgba(255,140,66,.3); background: var(--p2-soft); }
+.classification-badge.prio-P3 { color: var(--p3); border-color: rgba(244,185,95,.3); background: var(--p3-soft); }
+.classification-badge.prio-P4 { color: var(--p4); border-color: rgba(67,217,137,.3); background: var(--p4-soft); }
+.classification-badge.prio-unknown { color: var(--muted); }
+@keyframes prio-glow-p1 { 0%, 100% { box-shadow: 0 0 6px rgba(255,64,96,.15); } 50% { box-shadow: 0 0 14px rgba(255,64,96,.35); } }
+
+/* Severity badges */
+.classification-badge.sev-critical { color: var(--p1); border-color: rgba(255,64,96,.24); background: var(--p1-soft); }
+.classification-badge.sev-high { color: var(--p2); border-color: rgba(255,140,66,.24); background: var(--p2-soft); }
+.classification-badge.sev-medium { color: var(--p3); border-color: rgba(244,185,95,.24); background: var(--p3-soft); }
+.classification-badge.sev-low { color: var(--p4); border-color: rgba(67,217,137,.24); background: var(--p4-soft); }
+.classification-badge.sev-unknown { color: var(--muted); }
+
+/* KEV badge */
+.classification-badge.kev-yes { color: var(--p1); border-color: rgba(255,64,96,.35); background: rgba(255,64,96,.15); font-weight: 700; letter-spacing: .1em; animation: prio-glow-p1 2.5s ease-in-out infinite; }
+
+/* CVE cell styling */
+.cve-cell { font-weight: 600; color: var(--text) !important; }
+
+/* Vulnerability filter grid */
+.vuln-filters { grid-template-columns: 1.2fr 1.2fr 1fr 1fr .7fr auto auto; }
+
+/* Vulnerability table column widths */
+.vuln-table th:nth-child(1) { width: 140px; }
+.vuln-table th:nth-child(2) { width: 150px; }
+.vuln-table th:nth-child(3) { width: 110px; }
+.vuln-table th:nth-child(4) { width: 95px; }
+.vuln-table th:nth-child(5) { width: 65px; }
+.vuln-table th:nth-child(6) { width: 70px; }
+.vuln-table th:nth-child(7) { width: 55px; }
+.vuln-table th:nth-child(8) { width: 90px; }
+.vuln-table th:nth-child(9) { width: 85px; }
+
+/* Top CVEs section */
+.vuln-top-cves { border: 1px solid var(--line); border-radius: 14px; background: rgba(10,22,32,.9); box-shadow: 0 22px 70px rgba(0,0,0,.15); margin: 12px 0; overflow: hidden; }
+.vuln-top-cves > header { min-height: 78px; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.vuln-top-cves h2 { margin: 0; font-size: 18px; }
+.vuln-top-cves .eyebrow { margin-bottom: 5px; font-size: 8px; }
+.top-cves-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; padding: 16px; background: #08141d; }
+.top-cve-card { padding: 16px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface); transition: border-color .2s, box-shadow .2s; }
+.top-cve-card:hover { border-color: rgba(255,255,255,.12); box-shadow: 0 8px 28px rgba(0,0,0,.25); }
+.prio-border-P1 { border-left: 3px solid var(--p1); }
+.prio-border-P2 { border-left: 3px solid var(--p2); }
+.prio-border-P3 { border-left: 3px solid var(--p3); }
+.prio-border-P4 { border-left: 3px solid var(--p4); }
+.prio-border-unknown { border-left: 3px solid var(--muted); }
+.top-cve-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.top-cve-header strong { font-size: 13px; font-family: ui-monospace, monospace; color: var(--text); }
+.top-cve-meta { display: flex; gap: 12px; flex-wrap: wrap; color: #718a9a; font-size: 10px; }
+.top-cve-meta strong { color: #b8d4df; }
+.top-cve-kev { display: inline-flex; align-items: center; padding: 2px 6px; border-radius: 4px; color: var(--p1); background: var(--p1-soft); font-size: 8px; font-weight: 700; letter-spacing: .08em; }
+
+/* Responsive: vulnerability-specific */
+@media (max-width: 1100px) { .vuln-metrics { grid-template-columns: repeat(3, 1fr); }.vuln-filters { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) { .vuln-metrics { grid-template-columns: 1fr 1fr; }.vuln-filters { grid-template-columns: 1fr 1fr; }.top-cves-grid { grid-template-columns: 1fr; } }
+

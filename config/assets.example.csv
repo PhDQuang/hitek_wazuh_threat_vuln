@@ -1,0 +1,2 @@
+agent_id,asset_role,asset_criticality,environment,internet_exposed,contains_sensitive_data,network_zone,business_owner,sla_hours
+001,test_endpoint,2,test,false,false,lab,security-lab,168

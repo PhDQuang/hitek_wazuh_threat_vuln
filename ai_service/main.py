@@ -8,6 +8,9 @@ from typing import Any, Literal
 
 from fastapi import APIRouter, FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, StreamingResponse
+from dotenv import load_dotenv
+
+load_dotenv()
 
 from ai_service.history import event_statistics, recent_events, stream_events
 from ai_service.network_predictor import NetworkFlowPredictor
@@ -20,6 +23,11 @@ from ai_service.schemas import (
     WazuhAlertRequest,
 )
 from ai_service.suricata_features import build_suricata_features
+from ai_service.vulnerability_history import (
+    recent_vulnerabilities,
+    stream_vulnerabilities,
+    vulnerability_statistics,
+)
 
 logger = logging.getLogger("wazuh-ai-api")
 predictor: Predictor = build_predictor()
@@ -67,6 +75,9 @@ async def api_index() -> dict[str, Any]:
             "recent_events": "/api/v1/events/recent",
             "event_statistics": "/api/v1/events/stats",
             "event_stream": "/api/v1/events/stream",
+            "vulnerability_recent": "/api/v1/vulnerability/events/recent",
+            "vulnerability_statistics": "/api/v1/vulnerability/events/stats",
+            "vulnerability_stream": "/api/v1/vulnerability/events/stream",
         },
     }
 
@@ -237,6 +248,78 @@ async def get_event_stream(
     )
 
 
+def _vulnerability_file() -> Path:
+    return Path(
+        os.getenv(
+            "VULNERABILITY_ENRICHED_FILE",
+            "/var/ossec/logs/ai/enriched-vulnerabilities.jsonl",
+        )
+    )
+
+
+@api.get(
+    "/vulnerability/events/recent",
+    tags=["Vulnerability"],
+    summary="Read recent enriched vulnerability findings",
+)
+async def get_recent_vulnerabilities(
+    limit: int = Query(default=100, ge=1, le=500),
+    agent: str | None = Query(default=None, max_length=200),
+    cve_id: str | None = Query(default=None, max_length=30),
+    priority: str | None = Query(default=None, max_length=5),
+    severity: str | None = Query(default=None, max_length=20),
+) -> dict[str, Any]:
+    return recent_vulnerabilities(
+        _vulnerability_file(),
+        limit=limit,
+        agent=agent,
+        cve_id=cve_id,
+        priority=priority,
+        severity=severity,
+    )
+
+
+@api.get(
+    "/vulnerability/events/stats",
+    tags=["Vulnerability"],
+    summary="Summarize vulnerability findings",
+)
+async def get_vulnerability_statistics(
+    hours: int = Query(default=24, ge=1, le=24 * 30),
+    agent: str | None = Query(default=None, max_length=200),
+    cve_id: str | None = Query(default=None, max_length=30),
+    priority: str | None = Query(default=None, max_length=5),
+    severity: str | None = Query(default=None, max_length=20),
+) -> dict[str, Any]:
+    return vulnerability_statistics(
+        _vulnerability_file(),
+        hours=hours,
+        agent=agent,
+        cve_id=cve_id,
+        priority=priority,
+        severity=severity,
+    )
+
+
+@api.get(
+    "/vulnerability/events/stream",
+    tags=["Vulnerability"],
+    summary="Stream new vulnerability findings with SSE",
+)
+async def get_vulnerability_stream(
+    request: Request,
+) -> StreamingResponse:
+    return StreamingResponse(
+        stream_vulnerabilities(request, _vulnerability_file()),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "Connection": "keep-alive",
+            "X-Accel-Buffering": "no",
+        },
+    )
+
+
 @app.get("/", include_in_schema=False)
 async def dashboard() -> HTMLResponse:
     return HTMLResponse((static_dir / "index.html").read_text(encoding="utf-8"))
@@ -245,6 +328,11 @@ async def dashboard() -> HTMLResponse:
 @app.get("/alerts", include_in_schema=False)
 async def alerts_dashboard() -> HTMLResponse:
     return HTMLResponse((static_dir / "alerts.html").read_text(encoding="utf-8"))
+
+
+@app.get("/vulnerability", include_in_schema=False)
+async def vulnerability_dashboard() -> HTMLResponse:
+    return HTMLResponse((static_dir / "vulnerability.html").read_text(encoding="utf-8"))
 
 
 @app.get("/assets/styles.css", include_in_schema=False)
@@ -267,6 +355,14 @@ async def dashboard_script() -> Response:
 async def alerts_script() -> Response:
     return Response(
         (static_dir / "alerts.js").read_text(encoding="utf-8"),
+        media_type="application/javascript",
+    )
+
+
+@app.get("/assets/vulnerability.js", include_in_schema=False)
+async def vulnerability_script() -> Response:
+    return Response(
+        (static_dir / "vulnerability.js").read_text(encoding="utf-8"),
         media_type="application/javascript",
     )
 

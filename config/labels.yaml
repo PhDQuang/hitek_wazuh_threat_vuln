@@ -1,0 +1,23 @@
+{
+  "version": "heuristic-v1",
+  "weights": {
+    "cvss": 35.0,
+    "known_exploited": 20.0,
+    "epss": 15.0,
+    "asset_criticality": 10.0,
+    "internet_exposed": 8.0,
+    "production": 4.0,
+    "service_running": 3.0,
+    "port_open": 2.0,
+    "related_alerts_24h": 3.0
+  },
+  "related_alerts_24h_cap": 5,
+  "priority_thresholds": {
+    "P1": 90.0,
+    "P2": 70.0,
+    "P3": 40.0
+  },
+  "guardrails": {
+    "known_exploited_internet_production_minimum": 90.0
+  }
+}
